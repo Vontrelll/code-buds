@@ -1,0 +1,54 @@
+
+
+def kid_info(name, age, location):
+
+    dictionary = {
+        "name": name,
+        "age": age,
+        "location": location
+    }
+    return dictionary
+
+def format_kid(kid):
+    return f"{kid['name']} ({kid['age']}) - {kid['location']}"
+
+
+def average_age(kid_list):
+     if kid_list<1:
+            return 0
+     num_of_kids = len(kid_list)
+
+     total_Age = 0 
+
+     for kid in kid_list:
+        total_Age+= kid["age"]
+
+
+     return total_Age/ num_of_kids
+
+
+
+
+
+def main():
+    kid_list = []
+    while True:
+        name = input("Enter child's name: ")
+        if name == "done":
+            break
+
+        age = input("Enter child's age: ")
+        new_age = int(age)
+        location = input("Enter child's pickup location: ")
+        add_kid =  kid_info(name, new_age, location)
+
+        kid_list.append(add_kid)
+
+    if kid_list< 1:
+        print("no kids yet")
+            
+    print(kid_list)
+
+
+main()
+
