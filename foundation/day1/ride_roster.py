@@ -35,7 +35,7 @@ def main():
     while True:
         name = input("Enter child's name: ")
 
-        if name == "done":
+        if name.lower() == "done":
            break
 
         while True:
@@ -54,16 +54,16 @@ def main():
 
     if len(kid_list)< 1:
         print("no kids yet")
-
-    if len(kid_list) < 1:
-            print("No kids yet")    
-    else:    
-     for num, kid in enumerate(kid_list, start=1):
-        line = format_kid(kid)
-        print(f"{num}. {line}")
-     avg = average_age(kid_list)
-     print(f"Kids: {len(kid_list)}")
-     print(f"Average Age: {avg:.1f}")
+  
+    else: 
+        with open("roster.txt", "w") as f:
+            for num, kid in enumerate(kid_list, start=1):
+                line = format_kid(kid)
+                f.write(f"{num}. {line}\n")
+                print(f"{num}. {line}")
+            avg = average_age(kid_list)
+        print(f"Kids: {len(kid_list)}")
+        print(f"Average Age: {avg:.1f}")
 
 main()
 
