@@ -14,7 +14,7 @@ def format_kid(kid):
 
 
 def average_age(kid_list):
-     if kid_list<1:
+     if len(kid_list)<1:
             return 0
      num_of_kids = len(kid_list)
 
@@ -34,21 +34,36 @@ def main():
     kid_list = []
     while True:
         name = input("Enter child's name: ")
-        if name == "done":
-            break
 
-        age = input("Enter child's age: ")
-        new_age = int(age)
+        if name == "done":
+           break
+
+        while True:
+             try:
+                age = input("Enter child's age: ")
+                new_age = int(age)
+                break
+
+             except ValueError:
+                print("The age must be a number.")
+
         location = input("Enter child's pickup location: ")
         add_kid =  kid_info(name, new_age, location)
 
         kid_list.append(add_kid)
 
-    if kid_list< 1:
+    if len(kid_list)< 1:
         print("no kids yet")
-            
-    print(kid_list)
 
+    if len(kid_list) < 1:
+            print("No kids yet")    
+    else:    
+     for num, kid in enumerate(kid_list, start=1):
+        line = format_kid(kid)
+        print(f"{num}. {line}")
+     avg = average_age(kid_list)
+     print(f"Kids: {len(kid_list)}")
+     print(f"Average Age: {avg:.1f}")
 
 main()
 
