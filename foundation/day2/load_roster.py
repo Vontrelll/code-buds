@@ -1,7 +1,3 @@
-# 1. darvon (12) - chicago
-
-from uuid import NAMESPACE_URL
-
 
 def parse_line(line):
     number_split = line.split(".", maxsplit=1)
@@ -11,6 +7,7 @@ def parse_line(line):
     age = int(age_split[0].strip(")"))
     name = name_split[0].strip()
     return {"name": name, "age": age, "pickup": location}
+    
 
 def load_roster(path):
     try:
@@ -39,8 +36,8 @@ def group_by_pickup(kids):
         new_kids_dict[kid_spot].append(kid["name"])
     
     return new_kids_dict
-         
-            
+
+
 def main():
     roster = load_roster("roster.txt")
     if not roster:
