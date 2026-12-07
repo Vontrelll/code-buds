@@ -1,4 +1,5 @@
 from load_roster import load_roster
+
 def load_drivers(path):
     list_of_drivers = []
     try:
@@ -51,27 +52,27 @@ def main():
     drivers = load_drivers("drivers.txt")
 
     if not kids:
-        print("There are 0 kids that need pickup, check 'roster.txt' ")
+        print("There are 0 kids that need pickup, check 'roster.txt'")
         return
 
     if not drivers:
-        print("There are 0 drivers available, check 'drivers.txt' ")
+        print("There are 0 drivers available, check 'drivers.txt'")
         return
 
     unassigned_kids = assign_rides(kids, drivers)
 
     for driver in drivers:
-        print(f" {driver['driver']}: {len(driver['riders'])}/{driver['seats']}")
+        print(f"{driver['driver']}: {len(driver['riders'])}/{driver['seats']}")
         for kid in driver['riders']:
             print(f"   {kid}")
         
     if unassigned_kids:     
-     print("No Ride:")
-     for kid in unassigned_kids:
-        print(f"   {kid}")
+        print("No Ride:")
+        for kid in unassigned_kids:
+            print(f"   {kid}")
 
     else:
-        print("Everyone has a ride")
+        print("Everyone has a ride.")
 
 if __name__ == "__main__":
     main()
