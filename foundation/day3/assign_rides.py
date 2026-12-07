@@ -25,3 +25,10 @@ def load_drivers(path):
         print("There is no file available.")
         return []
 
+def seats_left(car):
+    total_seats = car["seats"]
+    total_riders = len(car["riders"])
+    seats_available = total_seats - total_riders
+
+    return seats_available
+
