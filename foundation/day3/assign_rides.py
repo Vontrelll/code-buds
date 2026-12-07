@@ -1,6 +1,5 @@
-
+from load_roster import load_roster
 def load_drivers(path):
-
     list_of_drivers = []
     try:
         with open(path, "r") as f:
@@ -32,3 +31,47 @@ def seats_left(car):
 
     return seats_available
 
+def assign_rides(kids, cars):
+    unassigned = []
+
+    for kid in kids:
+        for car in cars:
+            open_seats = seats_left(car)
+
+            if open_seats > 0:
+                car["riders"].append(kid["name"])
+                break
+        else:
+            unassigned.append(kid["name"])
+    return unassigned
+
+
+def main():
+    kids = load_roster("roster.txt")
+    drivers = load_drivers("drivers.txt")
+
+    if not kids:
+        print("There are 0 kids that need pickup, check 'roster.txt' ")
+        return
+
+    if not drivers:
+        print("There are 0 drivers available, check 'drivers.txt' ")
+        return
+
+    unassigned_kids = assign_rides(kids, drivers)
+
+    for driver in drivers:
+        print(f" {driver['driver']}: {len(driver['riders'])}/{driver['seats']}")
+        for kid in driver['riders']:
+            print(f"   {kid}")
+        
+    if unassigned_kids:     
+     print("No Ride:")
+     for kid in unassigned_kids:
+        print(f"   {kid}")
+
+    else:
+        print("Everyone has a ride")
+
+if __name__ == "__main__":
+    main()
