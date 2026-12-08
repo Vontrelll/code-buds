@@ -13,7 +13,7 @@ def parse_line(line):
     # Name check
     name_split = number_split[1].split("(")
     if len(name_split) != 2:
-        raise ValueError("The name is missing its opening parentheses.")
+        raise ValueError("The name is missing its opening parenthesis.")
     name = name_split[0].strip()
     if not name:
         raise ValueError("Please input a name.")
@@ -75,7 +75,7 @@ def group_by_pickup(kids):
 
 
 def main():
-    roster = load_roster("bad_roster.txt")
+    roster = load_roster("roster.txt")
     if not roster:
         return
     

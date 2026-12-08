@@ -15,7 +15,7 @@ if __name__ == "__main__":
         driver = parse_driver_line("Coach Tay, two")
         assert False, "Bad driver line should have raised value error"
     
-    except ValueError as e:
+    except ValueError:
         # Expected failure
         pass
 
@@ -29,16 +29,16 @@ if __name__ == "__main__":
         kid = parse_line("1. darvon 12 - chicago")
         assert False, "Bad kid line should have raised an error"
 
-    except ValueError as e:
+    except ValueError:
         # Expected Failure 
         pass
     
     
     bad_drivers = load_drivers("bad_drivers.txt")
-    assert len(load_drivers) == 2
+    assert len(bad_drivers) == 2
 
     bad_roster = load_roster("bad_roster.txt")
-    assert len(load_roster) == 2
+    assert len(bad_roster) == 2
         
 
     print("All parse and load checks passed!")

@@ -68,8 +68,8 @@ def assign_rides(kids, cars):
 def main():
     kids_file = "roster.txt"
     drivers_file = "drivers.txt"
-    kids = load_roster("roster.txt")
-    drivers = load_drivers("drivers.txt")
+    kids = load_roster(kids_file)
+    drivers = load_drivers(drivers_file)
 
     if kids is None:
         return 
