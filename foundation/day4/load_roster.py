@@ -53,7 +53,7 @@ def load_roster(path):
                 try:
                     list_of_kid_dicts.append(parse_line(line))
                 except ValueError as e:
-                    print(f"Skipped line: {e} in {path}")
+                    print(f"Skipped line {num} in {path}: {e}")
     
     except FileNotFoundError:
         print(f"Could not open {path}.")

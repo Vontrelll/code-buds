@@ -42,12 +42,3 @@ if __name__ == "__main__":
         
 
     print("All parse and load checks passed!")
-
-
-
-
-
-   
-
-
-
