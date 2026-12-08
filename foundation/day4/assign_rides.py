@@ -1,27 +1,26 @@
-from os import path
 from load_roster import load_roster
 
 def parse_driver_line(line):
 
-        split_driver_info = line.split(",")
-        if len(split_driver_info) != 2:
-            raise ValueError("Expected a name and a seat count separated by a comma.")
-        
-        driver_name = split_driver_info[0].strip()
-        if not driver_name:
-            raise ValueError("The driver's name is missing.")
+    split_driver_info = line.split(",")
+    if len(split_driver_info) != 2:
+        raise ValueError("Expected a name and a seat count separated by a comma.")
+    
+    driver_name = split_driver_info[0].strip()
+    if not driver_name:
+        raise ValueError("The driver's name is missing.")
 
-        seat_count_strip = split_driver_info[1].strip()
-        if not seat_count_strip:
-            raise ValueError("The number of seats is missing.")
-        
-        try:
-            seat_count_int = int(seat_count_strip)
+    seat_count_strip = split_driver_info[1].strip()
+    if not seat_count_strip:
+        raise ValueError("The number of seats is missing.")
+    
+    try:
+        seat_count_int = int(seat_count_strip)
 
-        except ValueError:
-            raise ValueError("the seat count isn't a whole number.")
-        
-        return {"driver": driver_name, "seats": seat_count_int, "riders": []}
+    except ValueError:
+        raise ValueError("The seat count isn't a whole number.")
+    
+    return {"driver": driver_name, "seats": seat_count_int, "riders": []}
 
 def load_drivers(path):
     list_of_drivers = []
@@ -67,21 +66,23 @@ def assign_rides(kids, cars):
 
 
 def main():
+    kids_file = "roster.txt"
+    drivers_file = "drivers.txt"
     kids = load_roster("roster.txt")
-    drivers = load_drivers("driverss.txt")
+    drivers = load_drivers("drivers.txt")
 
     if kids is None:
         return 
 
     if not kids:
-        print(f"There are 0 kids that need pickup, check {kids}.")
+        print(f"There are 0 kids that need pickup, check {kids_file}.")
         return
     
     if drivers is None:
         return 
 
     if not drivers:
-        print(f"There are 0 drivers available, check {drivers}")
+        print(f"There are 0 drivers available, check {drivers_file}")
         return
 
     unassigned_kids = assign_rides(kids, drivers)

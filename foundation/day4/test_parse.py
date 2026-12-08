@@ -34,10 +34,10 @@ if __name__ == "__main__":
         pass
     
     
-    load_drivers = load_drivers("bad_drivers.txt")
+    bad_drivers = load_drivers("bad_drivers.txt")
     assert len(load_drivers) == 2
 
-    load_roster = load_roster("bad_roster.txt")
+    bad_roster = load_roster("bad_roster.txt")
     assert len(load_roster) == 2
         
 
