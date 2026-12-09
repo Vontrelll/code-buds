@@ -3,8 +3,8 @@ from assign_rides import format_plan, save_plan
 if __name__ == "__main__":
     cars = [
         {"driver": "Coach Tay", "seats": 2, "riders": ["darvon", "darrius"]},
-        {"driver": "Ms. Rivera", "seats": 3, "riders": ["maya"]},
-        ]
+        {"driver": "Ms. Rivera", "seats": 3, "riders": ["maya"]}]
+
     unassigned = ["marcus", "nia"]
     no_one_left = []
 
@@ -14,9 +14,8 @@ if __name__ == "__main__":
 
 
     cars_all_placed = [
-    {"driver": "Coach Tay", "seats": 2, "riders": ["jalen", "sofia"]},
-    {"driver": "Ms. Rivera", "seats": 3, "riders": ["eli", "aria"]},
-    ]
+        {"driver": "Coach Tay", "seats": 2, "riders": ["jalen", "sofia"]},
+        {"driver": "Ms. Rivera", "seats": 3, "riders": ["eli", "aria"]}]
 
 
     expected = "Coach Tay: 2/2\n   jalen\n   sofia\nMs. Rivera: 2/3\n   eli\n   aria\nEveryone has a ride."
@@ -35,4 +34,3 @@ if __name__ == "__main__":
 
 
     print("All tests passed.")
-
