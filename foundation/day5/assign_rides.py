@@ -83,7 +83,7 @@ def main():
         return 
 
     if not drivers:
-        print(f"There are 0 drivers available, check {drivers_file}")
+        print(f"There are 0 drivers available, check {drivers_file}.")
         return
 
     unassigned_kids = assign_rides(kids, drivers)

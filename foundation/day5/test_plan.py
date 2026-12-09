@@ -34,5 +34,5 @@ if __name__ == "__main__":
         assert read_file == text + "\n", "Check 3 failed: Saved file doesn't match"
 
 
-    print("All test passed")
+    print("All tests passed.")
 
