@@ -117,8 +117,7 @@ def save_plan(path, plan_text):
         full_plan = plan_text + "\n"
         f.write(full_plan)
 
-        
-
 
 if __name__ == "__main__":
     main()
+    
