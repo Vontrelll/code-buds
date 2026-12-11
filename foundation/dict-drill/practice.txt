@@ -1,0 +1,10 @@
+# name, sport, day
+Maya, Tennis, Monday
+Eli, Soccer, Monday
+
+Zoe, Tennis, Monday
+Maya, Tennis, Wednesday
+Noah, Soccer, Monday
+Ava, Tennis, Monday
+Eli, Soccer, Friday
+Zoe, Soccer, Monday
