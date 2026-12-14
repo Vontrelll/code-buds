@@ -1,0 +1,21 @@
+Study Room Plan
+
+Room A (4 seats, 0 left)
+  Robotics: Maya (Monday), Zoe (Monday), Ruby (Tuesday)
+  Chess: Noah (Wednesday)
+Room B (3 seats, 0 left)
+  Debate: Eli (Tuesday), maya (Thursday)
+  Art Club: Priya (Friday)
+Room C (2 seats, 2 left)
+
+No Room
+  Coding: Ben (Monday), Omar (Tuesday), Ivy (Wednesday), Kai (Thursday)
+
+Skipped lines:
+  teams.txt line 8: expected 3 fields, got 2
+  teams.txt line 9: expected 3 fields, got 4
+  teams.txt line 10: missing team
+  teams.txt line 11: missing student
+  teams.txt line 18: missing session
+  rooms.txt line 4: seats must be a number
+  rooms.txt line 6: missing room/n

@@ -1,0 +1,18 @@
+# student, team, session
+Maya, Robotics, Monday
+Eli, Debate, Tuesday
+
+Zoe, Robotics, Monday
+Noah, Chess, Wednesday
+maya, Debate, Thursday
+Ava, Chess
+Liam, Yearbook, Friday, Room 2
+Sam, , Monday
+, Debate, Friday
+Priya, Art Club, Friday
+Ruby, Robotics, Tuesday
+Ben, Coding, Monday
+Omar, Coding, Tuesday
+Ivy, Coding, Wednesday
+Kai, Coding, Thursday
+Jay, Coding,

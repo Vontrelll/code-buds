@@ -1,0 +1,6 @@
+# room, seats
+Room A, 4 
+Room B, 3
+Loft, many
+Room C, 2
+, 5
