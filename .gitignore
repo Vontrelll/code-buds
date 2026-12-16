@@ -1,0 +1,4 @@
+__pycache__/
+test_ride_plan.txt
+.venv/
+.pytest_cache/
