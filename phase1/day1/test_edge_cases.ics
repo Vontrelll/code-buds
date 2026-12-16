@@ -1,0 +1,37 @@
+# Edge-case test file for ics_import.py (lines outside VEVENT blocks are skipped)
+# Block 1: no SUMMARY line (timed DTSTART and DTEND)
+# Block 2: no DTEND line (SUMMARY and timed DTSTART)
+# Block 3: no DTSTART line (SUMMARY and DTEND)
+# Block 4: values with extra colons (split on the first colon only)
+# Block 5: blank line between data lines inside the block
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+UID:edge-1
+DTSTART:20261217T170000
+DTEND:20261217T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:edge-2
+SUMMARY:Maya swim lesson
+DTSTART:20261218T163000
+END:VEVENT
+BEGIN:VEVENT
+UID:edge-3
+SUMMARY:Leo basketball tryouts
+DTEND:20261219T120000
+END:VEVENT
+BEGIN:VEVENT
+UID:edge-4
+SUMMARY:Travel soccer game: bus leaves at 3:15
+DTSTART:20261220T150000
+DTEND:20261220T171500Z
+END:VEVENT
+BEGIN:VEVENT
+UID:edge-5
+SUMMARY:Ava gymnastics practice
+
+DTSTART:20261221T090000
+DTEND:20261221T103000
+END:VEVENT
+END:VCALENDAR
