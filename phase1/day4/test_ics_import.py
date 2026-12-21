@@ -8,7 +8,7 @@ HERE = Path(__file__).parent
 
 @pytest.fixture
 def repeat_ics():
-    file = HERE/"repeat.ics"
+    file = HERE/"repeats.ics"
     call = read_ics(file)
     return call
 

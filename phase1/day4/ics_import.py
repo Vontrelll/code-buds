@@ -229,7 +229,7 @@ def repeating_events(event, rrule: dict, exdates: list):
         
 
 def main():
-    file = "repeat.ics"
+    file = "repeats.ics"
     call = read_ics(file)
     for event in call:
         if event.all_day:
